@@ -322,5 +322,14 @@
     "ventasAcum": 34,
     "puntProm": 0,
     "auto": true
+  },
+  {
+    "ts": 1797052891446,
+    "fecha": "12/12/2026",
+    "mes": "Noviembre",
+    "avance": 30,
+    "ventasAcum": 34,
+    "puntProm": 0,
+    "auto": true
   }
 ]
